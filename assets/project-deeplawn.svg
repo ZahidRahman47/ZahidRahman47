@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151c3a"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="238" rx="16" fill="url(#bg)" stroke="url(#g)" stroke-width="2"/>
+<rect x="28" y="30" width="46" height="5" rx="2.5" fill="url(#g)"/>
+<text x="28" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">DeepLawn</text>
+<text x="28" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Modern, responsive web application</text>
+<text x="28" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">built with a clean component system.</text>
+<rect x="28" y="184" width="73.80000000000001" height="26" rx="13" fill="#4ade80" fill-opacity="0.18" stroke="#4ade80" stroke-opacity="0.6"/><text x="64.9" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4ade80" text-anchor="middle">Next.js</text><rect x="109.80000000000001" y="184" width="81.2" height="26" rx="13" fill="#4ade80" fill-opacity="0.18" stroke="#4ade80" stroke-opacity="0.6"/><text x="150.4" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4ade80" text-anchor="middle">Tailwind</text>
+<g transform="translate(395,28)"><rect width="180" height="130" rx="10" fill="#ffffff" fill-opacity="0.06"/>
+<circle cx="140" cy="32" r="16" fill="#fde047" fill-opacity="0.9"><animate attributeName="r" values="16;18;16" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M0 100 Q45 70 90 95 T180 85 V130 H0Z" fill="url(#g)" fill-opacity="0.85"/><path d="M0 112 Q50 90 100 110 T180 104 V130 H0Z" fill="#052e16" fill-opacity="0.55"/></g>
+</svg>

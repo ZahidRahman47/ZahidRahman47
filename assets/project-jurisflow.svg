@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151c3a"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="238" rx="16" fill="url(#bg)" stroke="url(#g)" stroke-width="2"/>
+<rect x="28" y="30" width="46" height="5" rx="2.5" fill="url(#g)"/>
+<text x="28" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">JurisFlow</text>
+<text x="28" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Workflow application built with</text>
+<text x="28" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Claude as an AI pair programmer.</text>
+<rect x="28" y="184" width="96.0" height="26" rx="13" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-opacity="0.6"/><text x="76.0" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f59e0b" text-anchor="middle">JavaScript</text><rect x="132.0" y="184" width="103.4" height="26" rx="13" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-opacity="0.6"/><text x="183.7" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f59e0b" text-anchor="middle">AI-assisted</text>
+<g transform="translate(395,28)"><rect width="180" height="130" rx="10" fill="#ffffff" fill-opacity="0.06"/>
+<line x1="40" y1="40" x2="90" y2="65" stroke="#94a3b8" stroke-width="2"/><line x1="140" y1="40" x2="90" y2="65" stroke="#94a3b8" stroke-width="2"/><line x1="90" y1="65" x2="90" y2="105" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="40" cy="40" r="14" fill="#38bdf8"/><circle cx="140" cy="40" r="14" fill="#a78bfa"/><circle cx="90" cy="65" r="16" fill="url(#g)"/><circle cx="90" cy="105" r="12" fill="#4ade80"/>
+<circle r="4" fill="#fff"><animateMotion dur="3s" repeatCount="indefinite" path="M40 40 L90 65 L90 105"/></circle></g>
+</svg>

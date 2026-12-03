@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151c3a"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="238" rx="16" fill="url(#bg)" stroke="url(#g)" stroke-width="2"/>
+<rect x="28" y="30" width="46" height="5" rx="2.5" fill="url(#g)"/>
+<text x="28" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">Gems.vip</text>
+<text x="28" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Web3 platform built to serve a</text>
+<text x="28" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">large-scale user base.</text>
+<rect x="28" y="184" width="73.80000000000001" height="26" rx="13" fill="#c084fc" fill-opacity="0.18" stroke="#c084fc" stroke-opacity="0.6"/><text x="64.9" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c084fc" text-anchor="middle">Next.js</text><rect x="109.80000000000001" y="184" width="96.0" height="26" rx="13" fill="#c084fc" fill-opacity="0.18" stroke="#c084fc" stroke-opacity="0.6"/><text x="157.8" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c084fc" text-anchor="middle">TypeScript</text><rect x="213.8" y="184" width="51.6" height="26" rx="13" fill="#c084fc" fill-opacity="0.18" stroke="#c084fc" stroke-opacity="0.6"/><text x="239.60000000000002" y="201" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c084fc" text-anchor="middle">Web3</text>
+<g transform="translate(395,28)"><rect width="180" height="130" rx="10" fill="#ffffff" fill-opacity="0.06"/>
+<polygon points="90,18 130,50 90,112 50,50" fill="url(#g)" fill-opacity="0.9"/><polygon points="50,50 130,50 90,18" fill="#fff" fill-opacity="0.25"/><polygon points="90,50 130,50 90,112" fill="#000" fill-opacity="0.2"/>
+<circle cx="150" cy="25" r="3" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle><circle cx="30" cy="95" r="2.5" fill="#fff"><animate attributeName="opacity" values="1;0;1" dur="2.5s" repeatCount="indefinite"/></circle></g>
+</svg>

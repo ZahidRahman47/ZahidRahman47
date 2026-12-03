@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="0.5" stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<rect width="1200" height="160" rx="20" fill="url(#g)"/>
+<path d="M0 110 Q150 70 300 110 T600 110 T900 110 T1200 110 V160 H0Z" fill="#fff" fill-opacity="0.12"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 110 Q150 70 300 110 T600 110 T900 110 T1200 110 V160 H0Z;M0 110 Q150 150 300 110 T600 110 T900 110 T1200 110 V160 H0Z;M0 110 Q150 70 300 110 T600 110 T900 110 T1200 110 V160 H0Z"/></path>
+<text x="600" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">Let's build something great together</text>
+<text x="600" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#e0e7ff" text-anchor="middle">codewithxohii@gmail.com · codewithzahid.vercel.app</text></svg>

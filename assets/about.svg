@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+<rect width="800" height="360" rx="16" fill="#0b1020" stroke="#6366f1" stroke-opacity="0.6"/>
+<rect width="800" height="40" rx="16" fill="#111936"/><rect y="24" width="800" height="16" fill="#111936"/>
+<circle cx="26" cy="20" r="6" fill="#ef4444"/><circle cx="46" cy="20" r="6" fill="#f59e0b"/><circle cx="66" cy="20" r="6" fill="#22c55e"/>
+<text x="400" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">about-zahid.ts</text>
+<text x="24" y="72" font-family="Consolas, Menlo, monospace" font-size="16" fill="#c084fc">const <tspan fill="#60a5fa">zahid</tspan><tspan fill="#e2e8f0"> = {</tspan></text>
+<text x="44" y="100" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">role</tspan>: <tspan fill="#86efac">&quot;Senior Frontend Engineer&quot;</tspan>,</text>
+<text x="44" y="128" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">experience</tspan>: <tspan fill="#86efac">&quot;5+ years&quot;</tspan>,</text>
+<text x="44" y="156" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">company</tspan>: <tspan fill="#86efac">&quot;Quecko.inc&quot;</tspan>,</text>
+<text x="44" y="184" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">location</tspan>: <tspan fill="#86efac">&quot;Islamabad, Pakistan&quot;</tspan>,</text>
+<text x="44" y="212" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">frontend</tspan>: <tspan fill="#86efac">[&quot;React&quot;,&quot;Next.js&quot;,&quot;TypeScript&quot;]</tspan>,</text>
+<text x="44" y="240" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">backend</tspan>: <tspan fill="#86efac">[&quot;Node.js&quot;,&quot;Express&quot;,&quot;MongoDB&quot;]</tspan>,</text>
+<text x="44" y="268" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">web3</tspan>: <tspan fill="#86efac">[&quot;Wagmi&quot;,&quot;Viem&quot;,&quot;Ethers.js&quot;]</tspan>,</text>
+<text x="44" y="296" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#7dd3fc">ai</tspan>: <tspan fill="#86efac">[&quot;LLM APIs&quot;,&quot;Agents&quot;,&quot;MCP&quot;]</tspan>,</text>
+<text x="24" y="324" font-family="Consolas, Menlo, monospace" font-size="16" fill="#e2e8f0">};<rect x="46" y="310" width="9" height="17" fill="#a5b4fc"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></text>
+</svg>
