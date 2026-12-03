@@ -1,0 +1,5 @@
+1. Go to github.com/ZahidRahman47/ZahidRahman47 (your profile repo).
+2. Upload the whole "assets" folder (8 SVG files) to the repo root.
+3. Replace README.md with the README.md in this zip.
+4. Commit. Your profile updates immediately.
+Optional: replace the portfolio links in Featured Projects with each project's live URL.
