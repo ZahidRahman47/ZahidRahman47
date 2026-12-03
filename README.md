@@ -1,127 +1,103 @@
-<div align="center">
-
-<img src="assets/header.svg" alt="Zahid Rahman - Senior Frontend & Full Stack Engineer" width="100%" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Express+%7C+MongoDB;Web3+%7C+AI+Engineering+%7C+MCP;Building+scalable+products+from+idea+to+production" alt="Typing animation" />
+<a href="https://www.zahidrahman.work">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Zahid Rahman. Senior full stack engineer. Real-time and Web3 products for platforms with 2.5M+ users. Open to roles in Islamabad or remote.">
+  </picture>
 </a>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img src="assets/metrics-light.svg" width="100%" alt="2.5M+ users on platforms I've built for. $32M+ trading volume through Rain. 16+ airline APIs in one booking engine. 40+ projects across fintech, SaaS, travel and Web3.">
+</picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codewithzahid.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://codewithzahid.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xahidpg47)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:codewithxohii@gmail.com)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/zahidrahman47)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@codewithxohii)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-selected-work-dark.svg">
+  <img src="assets/section-selected-work-light.svg" width="100%" alt="01 Selected work">
+</picture>
 
-</div>
+<a href="https://rain.trade">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-rain-dark.svg">
+    <img src="assets/work-rain-light.svg" width="100%" alt="Rain: real-time trading app on Arbitrum with live prices, order books and one-tap trades. $32M+ trading volume. Next.js, WebSockets, ERC-4337.">
+  </picture>
+</a>
+<a href="https://gems.vip">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-gems-dark.svg">
+    <img src="assets/work-gems-light.svg" width="100%" alt="gems.vip: token launchpad with wallet-gated presales and vesting dashboards. 2.5M+ platform users. Next.js, wagmi, TanStack Query.">
+  </picture>
+</a>
+<a href="https://resolution.rain.one">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-rain-resolution-dark.svg">
+    <img src="assets/work-rain-resolution-light.svg" width="100%" alt="Rain Resolution Center: propose outcomes, raise disputes and file appeals on Rain markets. Next.js, wagmi, Arbitrum.">
+  </picture>
+</a>
+<a href="https://www.zahidrahman.work">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-travel-dark.svg">
+    <img src="assets/work-travel-light.svg" width="100%" alt="Travel Booking Engine: one search-to-ticket flow over 16+ airline APIs, with failover and fare caching. React, TypeScript, REST APIs.">
+  </picture>
+</a>
+<a href="https://job-mission-frontend.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-job-mission-dark.svg">
+    <img src="assets/work-job-mission-light.svg" width="100%" alt="Job Mission: job-application tracker with Gmail capture, a pipeline and automated follow-ups, built solo. Next.js, Node.js, MongoDB.">
+  </picture>
+</a>
+<a href="https://deeplawn.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-deeplawn-dark.svg">
+    <img src="assets/work-deeplawn-light.svg" width="100%" alt="DeepLawn: embeddable quoting widget with satellite-measured pricing and Stripe payments. React, Google Maps API, Stripe.">
+  </picture>
+</a>
 
-<img src="assets/divider.svg" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
+  <img src="assets/section-stack-light.svg" width="100%" alt="02 Stack">
+</picture>
 
-## 👨‍💻 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS, TanStack Query, Redux Toolkit, Framer Motion. Backend: Node.js, Express, GraphQL, MongoDB, PostgreSQL, Redis, WebSockets. Web3 integration: wagmi, viem, ethers.js, WalletConnect, ERC-4337 wallets, Arbitrum. AI and product: LLM APIs, AI agents, MCP, Stripe, Twilio, Google Maps API.">
+</picture>
 
-<table>
-<tr>
-<td width="55%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-experience-dark.svg">
+  <img src="assets/section-experience-light.svg" width="100%" alt="03 Experience">
+</picture>
 
-Software Engineer with **5+ years** of experience building scalable, high-performance web applications across **SaaS, FinTech, TravelTech and Web3**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img src="assets/experience-light.svg" width="100%" alt="Quecko Inc., Software Engineer, Nov 2023 to Sep 2026. S&H Installment, Full Stack Engineer, Mar to Aug 2023. Bukhari Travels, Software Engineer, Aug 2022 to Nov 2023. Samsoft Technologies, Software Engineer, Aug 2021 to Jul 2022. Now open to senior roles.">
+</picture>
 
-I specialize in **React, Next.js and TypeScript**, with production backend experience in **Node.js, Express and MongoDB**. I'm also building with **LLM integrations, AI agents and MCP**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-now-dark.svg">
+  <img src="assets/section-now-light.svg" width="100%" alt="04 Now">
+</picture>
 
-- ⚛️ **Frontend:** accessible, high-performance apps
-- 🏗️ **Full Stack:** REST APIs, auth, database-driven products
-- ⛓️ **Web3:** wallets, dApps, smart contract interactions, ERC-4337
-- 🤖 **AI:** LLM APIs, AI features, agent workflows
-- ⚡ **Performance:** rendering, state management, architecture
+<a href="https://github.com/ZahidRahman47/jurisflow">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+    <img src="assets/now-light.svg" width="100%" alt="Building JurisFlow, a multi-tenant practice management API for law firms. Exploring AI engineering: LLM features, RAG, agents and MCP. Looking for senior frontend or full stack roles, Islamabad or remote.">
+  </picture>
+</a>
 
-</td>
-<td width="45%" valign="top">
+<br><br>
 
-<img src="assets/about.svg" alt="about-zahid.ts" width="100%" />
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" />
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Web3 & AI**
-
-![Ethers](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethereum&logoColor=white)
-![Wagmi](https://img.shields.io/badge/Wagmi-1C1B1B?style=for-the-badge)
-![Viem](https://img.shields.io/badge/Viem-FFC517?style=for-the-badge&logoColor=black)
-![WalletConnect](https://img.shields.io/badge/WalletConnect-3B99FC?style=for-the-badge&logo=walletconnect&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![LLM APIs](https://img.shields.io/badge/LLM_APIs-D97757?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-6366F1?style=for-the-badge)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-<img src="assets/divider.svg" width="100%" />
-
-## 🚀 Featured Projects
-
-<!-- Replace the portfolio links below with each project's live URL or repo. -->
-<table>
-<tr>
-<td width="50%"><a href="https://codewithzahid.vercel.app"><img src="assets/project-jobmission.svg" alt="Job Mission" /></a></td>
-<td width="50%"><a href="https://codewithzahid.vercel.app"><img src="assets/project-gems.svg" alt="Gems.vip" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://codewithzahid.vercel.app"><img src="assets/project-raintrade.svg" alt="Rain Trade" /></a></td>
-<td width="50%"><a href="https://codewithzahid.vercel.app"><img src="assets/project-deeplawn.svg" alt="DeepLawn" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/ZahidRahman47/jurisflow"><img src="assets/project-jurisflow.svg" alt="JurisFlow" /></a></td>
-<td width="50%"></td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" />
-
-## 📊 GitHub Stats
+<a href="mailto:codewithxohii@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer-light.svg" width="100%" alt="Let's build something. Open to senior frontend and full stack roles. codewithxohii@gmail.com">
+  </picture>
+</a>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZahidRahman47&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZahidRahman47&theme=tokyonight" />
+  <a href="https://www.zahidrahman.work">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/xahidpg47">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.upwork.com/freelancers/~0139398d86cc253120">Upwork</a> &nbsp;·&nbsp;
+  <a href="https://dev.to/zahidrahman47">Dev.to</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@codewithxohii">Medium</a> &nbsp;·&nbsp;
+  <a href="mailto:codewithxohii@gmail.com">Email</a>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ZahidRahman47&theme=tokyonight&hide_border=true" height="150" />
-</p>
-
-<img src="assets/divider.svg" width="100%" />
-
-## 🌱 Currently Exploring
-
-- 🧠 AI engineering, LLMs, RAG and AI agents
-- 🔌 Model Context Protocol (MCP) and intelligent developer tools
-- 🏗️ Scalable SaaS architecture and distributed systems
-- ⚡ Performance engineering and production-grade Node.js backends
-
-<br/>
-
-<img src="assets/footer.svg" alt="Let's build something great together" width="100%" />
